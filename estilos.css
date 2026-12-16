@@ -1,0 +1,177 @@
+
+/* ESTILOS GENERALES */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
+    background-color: white;
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+
+/* CABECERA */
+
+header {
+    background-color: #205570;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+header p {
+    margin: 10px 0 0;
+    font-size: 18px;
+}
+
+
+/* MENÚ DE NAVEGACIÓN */
+
+nav {
+    background-color: #15394d;
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+/* CONTENIDO PRINCIPAL */
+
+main {
+    padding: 15px 35px;
+}
+
+section {
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #205570;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+
+/* APARTADO DE CURSOS */
+
+.contenedor-cursos {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.contenedor-cursos img {
+    width: 40%;
+    border-radius: 5px;
+}
+
+.contenedor-cursos li {
+    margin-bottom: 12px;
+}
+
+
+/* FORMULARIO */
+
+form {
+    background-color: #f1f6f9;
+    border: 1px solid #c5cdd3;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.campo {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.campo label {
+    width: 90px;
+}
+
+input[type="text"],
+input[type="email"] {
+    flex: 1;
+    min-width: 0;
+    padding: 6px;
+    border: 1px solid #8a969e;
+    border-radius: 4px;
+}
+
+
+/* BOTONES DE SELECCIÓN */
+
+fieldset {
+    border: none;
+    padding: 0;
+    margin: 0 0 12px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+legend {
+    float: left;
+    width: 90px;
+    padding: 0;
+}
+
+.opciones {
+    display: flex;
+    flex: 1;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.condiciones {
+    margin-bottom: 12px;
+}
+
+
+/* BOTÓN DE ENVÍO */
+
+button {
+    background-color: #205570;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 35px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #15394d;
+}
+
+
+/* PIE DE PÁGINA */
+
+footer {
+    background-color: #15394d;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+
+footer p {
+    margin: 0;
+}

@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula Digital</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <header id="inicio">
+        <h1>AULA DIGITAL</h1>
+        <p>Aprende con nosotros</p>
+    </header>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#cursos">Cursos</a>
+        <a href="#inscripcion">Inscripción</a>
+    </nav>
+
+    <main>
+
+        <section id="cursos">
+
+            <h2>Nuestros cursos</h2>
+
+            <p>Descubre nuestra oferta de formación en informática.</p>
+
+            <div class="contenedor-cursos">
+
+                <img src="ordenador.png"
+                     alt="Ordenador portátil con un símbolo de programación">
+
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>Informática básica</li>
+                </ul>
+
+            </div>
+
+        </section>
+
+        <section id="inscripcion">
+
+            <h2>Formulario de inscripción</h2>
+
+            <form>
+
+                <div class="campo">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+
+                <div class="campo">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <fieldset>
+                    <legend>Curso:</legend>
+
+                    <div class="opciones">
+
+                        <label>
+                            <input type="radio" name="curso" value="html" required>
+                            HTML
+                        </label>
+
+                        <label>
+                            <input type="radio" name="curso" value="css">
+                            CSS
+                        </label>
+
+                        <label>
+                            <input type="radio" name="curso" value="informatica">
+                            Informática
+                        </label>
+
+                    </div>
+
+                </fieldset>
+
+                <div class="condiciones">
+                    <label>
+                        <input type="checkbox" name="condiciones" value="aceptadas" required>
+                        Acepto las condiciones.
+                    </label>
+                </div>
+
+                <button type="submit">Enviar</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Aula Digital – 2026</p>
+    </footer>
+
+</body>
+
+</html>
